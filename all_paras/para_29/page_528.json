@@ -503,10 +503,23 @@
       "lineNumber": 25,
       "rotation": 0,
       "bbox": {
-        "x": 0.201306,
+        "x": 0.624144,
         "y": 0.898536,
-        "width": 0.599483,
+        "width": 0.176645,
         "height": 0.060878
+      }
+    },
+    {
+      "refKey": "77:50",
+      "surahNumber": 77,
+      "ayahNumber": 50,
+      "lineNumber": 2,
+      "rotation": 0,
+      "bbox": {
+        "x": 0.206206,
+        "y": 0.899623,
+        "width": 0.418166,
+        "height": 0.06314
       }
     }
   ]

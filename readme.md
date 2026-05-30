@@ -16,7 +16,7 @@ This newer repository was created after noticing that many readers and hifz stud
 
 ## About
 
-This repository provides manually verified ayah coordinate annotations for the 16-line IndoPak / Taj Company Mushaf.
+This repository provides manually verified ayah coordinate and bounding box annotations for the complete 16-line IndoPak / Taj Company Mushaf.
 
 The project was created while building Quran applications that required accurate ayah interaction, highlighting, and synchronization while preserving the familiar appearance of the printed IndoPak Mushaf commonly used across Pakistan, India, and surrounding regions.
 
@@ -34,6 +34,18 @@ The result is an interaction-ready dataset intended to help developers, research
 * Based on the 16-line IndoPak / Taj Company Mushaf layout
 * Interaction-ready JSON coordinate data
 * Suitable for web and mobile Quran applications
+
+---
+
+## Dataset Statistics
+
+* Complete Quran coverage
+* 548 scanned Quran page assets
+* 6,236 ayah annotations
+* Manually reviewed and verified
+* Support for multi-line ayahs
+* Support for multi-segment ayah continuation
+* Interaction-ready coordinate metadata
 
 ---
 
@@ -122,7 +134,11 @@ This dataset may be useful for:
 * Interactive Mushaf systems
 
 ---
+## Search Terms
 
+Quran Dataset, IndoPak Quran Dataset, Quran Annotation Dataset, Ayah Coordinates, Ayah Bounding Boxes, Verse Bounding Boxes, Quran Page Coordinates, Quran Verse Localization, Quran Image Dataset, Scanned Quran Pages, Taj Company Mushaf, IndoPak Mushaf, Quran Computer Vision, Quran OCR Dataset, Quran Segmentation, Ayah Highlighting, Interactive Quran Dataset, Quran Navigation Dataset, Quran Spatial Metadata, Quran Page Annotation
+
+---
 ## Note
 
 This dataset was created as part of a long-term personal project focused on interactive Quran applications using the 16-line IndoPak Mushaf.

@@ -1,0 +1,110 @@
+{
+  "pageNumber": 97,
+  "image": "page_097.webp",
+  "ayahBoxes": [
+    {
+      "refKey": "4:176",
+      "surahNumber": 4,
+      "ayahNumber": 176,
+      "lineNumber": 8,
+      "rotation": 0,
+      "bbox": {
+        "x": 0.175777,
+        "y": 0.046148,
+        "width": 0.702273,
+        "height": 0.057785
+      }
+    },
+    {
+      "refKey": "5:1",
+      "surahNumber": 5,
+      "ayahNumber": 1,
+      "lineNumber": 2,
+      "rotation": 0,
+      "bbox": {
+        "x": 0.119527,
+        "y": 0.156902,
+        "width": 0.796023,
+        "height": 0.107143
+      }
+    },
+    {
+      "refKey": "5:1",
+      "surahNumber": 5,
+      "ayahNumber": 1,
+      "lineNumber": 3,
+      "rotation": 0,
+      "bbox": {
+        "x": 0.569527,
+        "y": 0.265249,
+        "width": 0.352841,
+        "height": 0.051766
+      }
+    },
+    {
+      "refKey": "5:2",
+      "surahNumber": 5,
+      "ayahNumber": 2,
+      "lineNumber": 3,
+      "rotation": 0,
+      "bbox": {
+        "x": 0.119527,
+        "y": 0.264045,
+        "width": 0.448295,
+        "height": 0.050562
+      }
+    },
+    {
+      "refKey": "5:2",
+      "surahNumber": 5,
+      "ayahNumber": 2,
+      "lineNumber": 4,
+      "rotation": 0,
+      "bbox": {
+        "x": 0.121231,
+        "y": 0.317014,
+        "width": 0.801136,
+        "height": 0.264848
+      }
+    },
+    {
+      "refKey": "5:2",
+      "surahNumber": 5,
+      "ayahNumber": 2,
+      "lineNumber": 5,
+      "rotation": 0,
+      "bbox": {
+        "x": 0.59339,
+        "y": 0.579454,
+        "width": 0.328977,
+        "height": 0.05297
+      }
+    },
+    {
+      "refKey": "5:3",
+      "surahNumber": 5,
+      "ayahNumber": 3,
+      "lineNumber": 4,
+      "rotation": 0,
+      "bbox": {
+        "x": 0.117822,
+        "y": 0.57825,
+        "width": 0.473864,
+        "height": 0.055377
+      }
+    },
+    {
+      "refKey": "5:3",
+      "surahNumber": 5,
+      "ayahNumber": 3,
+      "lineNumber": 5,
+      "rotation": 0,
+      "bbox": {
+        "x": 0.126345,
+        "y": 0.634831,
+        "width": 0.797727,
+        "height": 0.263644
+      }
+    }
+  ]
+}

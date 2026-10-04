@@ -1,0 +1,201 @@
+{
+  "pageNumber": 320,
+  "image": "page_320.webp",
+  "ayahBoxes": [
+    {
+      "refKey": "24:31",
+      "surahNumber": 24,
+      "ayahNumber": 31,
+      "lineNumber": 8,
+      "rotation": -1,
+      "bbox": {
+        "x": 0.136466,
+        "y": 0.03772,
+        "width": 0.727414,
+        "height": 0.0626
+      }
+    },
+    {
+      "refKey": "24:31",
+      "surahNumber": 24,
+      "ayahNumber": 31,
+      "lineNumber": 9,
+      "rotation": -1,
+      "bbox": {
+        "x": 0.312478,
+        "y": 0.100321,
+        "width": 0.554517,
+        "height": 0.056581
+      }
+    },
+    {
+      "refKey": "24:32",
+      "surahNumber": 24,
+      "ayahNumber": 32,
+      "lineNumber": 10,
+      "rotation": 0,
+      "bbox": {
+        "x": 0.131793,
+        "y": 0.105136,
+        "width": 0.17757,
+        "height": 0.056581
+      }
+    },
+    {
+      "refKey": "24:32",
+      "surahNumber": 24,
+      "ayahNumber": 32,
+      "lineNumber": 2,
+      "rotation": -1,
+      "bbox": {
+        "x": 0.131793,
+        "y": 0.155698,
+        "width": 0.733645,
+        "height": 0.060193
+      }
+    },
+    {
+      "refKey": "24:32",
+      "surahNumber": 24,
+      "ayahNumber": 32,
+      "lineNumber": 3,
+      "rotation": -1,
+      "bbox": {
+        "x": 0.318709,
+        "y": 0.215891,
+        "width": 0.551402,
+        "height": 0.054173
+      }
+    },
+    {
+      "refKey": "24:33",
+      "surahNumber": 24,
+      "ayahNumber": 33,
+      "lineNumber": 4,
+      "rotation": 0,
+      "bbox": {
+        "x": 0.131793,
+        "y": 0.215891,
+        "width": 0.188474,
+        "height": 0.058989
+      }
+    },
+    {
+      "refKey": "24:33",
+      "surahNumber": 24,
+      "ayahNumber": 33,
+      "lineNumber": 5,
+      "rotation": -1,
+      "bbox": {
+        "x": 0.133621,
+        "y": 0.272481,
+        "width": 0.735202,
+        "height": 0.229023
+      }
+    },
+    {
+      "refKey": "24:33",
+      "surahNumber": 24,
+      "ayahNumber": 33,
+      "lineNumber": 6,
+      "rotation": -1,
+      "bbox": {
+        "x": 0.198744,
+        "y": 0.501204,
+        "width": 0.669782,
+        "height": 0.05658
+      }
+    },
+    {
+      "refKey": "24:34",
+      "surahNumber": 24,
+      "ayahNumber": 34,
+      "lineNumber": 7,
+      "rotation": 0,
+      "bbox": {
+        "x": 0.128678,
+        "y": 0.503612,
+        "width": 0.071651,
+        "height": 0.057785
+      }
+    },
+    {
+      "refKey": "24:34",
+      "surahNumber": 24,
+      "ayahNumber": 34,
+      "lineNumber": 5,
+      "rotation": 0,
+      "bbox": {
+        "x": 0.131793,
+        "y": 0.556581,
+        "width": 0.738318,
+        "height": 0.058988
+      }
+    },
+    {
+      "refKey": "24:34",
+      "surahNumber": 24,
+      "ayahNumber": 34,
+      "lineNumber": 8,
+      "rotation": 0,
+      "bbox": {
+        "x": 0.591295,
+        "y": 0.613162,
+        "width": 0.277259,
+        "height": 0.056581
+      }
+    },
+    {
+      "refKey": "24:35",
+      "surahNumber": 24,
+      "ayahNumber": 35,
+      "lineNumber": 6,
+      "rotation": -1,
+      "bbox": {
+        "x": 0.133351,
+        "y": 0.614366,
+        "width": 0.459502,
+        "height": 0.060193
+      }
+    },
+    {
+      "refKey": "24:35",
+      "surahNumber": 24,
+      "ayahNumber": 35,
+      "lineNumber": 7,
+      "rotation": 0,
+      "bbox": {
+        "x": 0.133351,
+        "y": 0.672151,
+        "width": 0.735202,
+        "height": 0.23114
+      }
+    },
+    {
+      "refKey": "24:35",
+      "surahNumber": 24,
+      "ayahNumber": 35,
+      "lineNumber": 8,
+      "rotation": 0,
+      "bbox": {
+        "x": 0.571045,
+        "y": 0.899679,
+        "width": 0.299066,
+        "height": 0.063804
+      }
+    },
+    {
+      "refKey": "24:36",
+      "surahNumber": 24,
+      "ayahNumber": 36,
+      "lineNumber": 7,
+      "rotation": 0,
+      "bbox": {
+        "x": 0.133351,
+        "y": 0.902087,
+        "width": 0.437695,
+        "height": 0.0626
+      }
+    }
+  ]
+}

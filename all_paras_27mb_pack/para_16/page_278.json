@@ -1,0 +1,370 @@
+{
+  "pageNumber": 278,
+  "image": "page_278.webp",
+  "ayahBoxes": [
+    {
+      "refKey": "19:31",
+      "surahNumber": 19,
+      "ayahNumber": 31,
+      "lineNumber": 1,
+      "rotation": 0,
+      "bbox": {
+        "x": 0.721978,
+        "y": 0.033267,
+        "width": 0.138243,
+        "height": 0.062874
+      }
+    },
+    {
+      "refKey": "19:32",
+      "surahNumber": 19,
+      "ayahNumber": 32,
+      "lineNumber": 2,
+      "rotation": 0,
+      "bbox": {
+        "x": 0.231022,
+        "y": 0.034265,
+        "width": 0.492248,
+        "height": 0.06487
+      }
+    },
+    {
+      "refKey": "19:33",
+      "surahNumber": 19,
+      "ayahNumber": 33,
+      "lineNumber": 3,
+      "rotation": 0,
+      "bbox": {
+        "x": 0.136707,
+        "y": 0.037259,
+        "width": 0.095607,
+        "height": 0.062874
+      }
+    },
+    {
+      "refKey": "19:33",
+      "surahNumber": 19,
+      "ayahNumber": 33,
+      "lineNumber": 4,
+      "rotation": 0,
+      "bbox": {
+        "x": 0.264614,
+        "y": 0.100133,
+        "width": 0.595607,
+        "height": 0.055888
+      }
+    },
+    {
+      "refKey": "19:34",
+      "surahNumber": 19,
+      "ayahNumber": 34,
+      "lineNumber": 4,
+      "rotation": 0,
+      "bbox": {
+        "x": 0.136707,
+        "y": 0.101131,
+        "width": 0.130491,
+        "height": 0.05489
+      }
+    },
+    {
+      "refKey": "19:34",
+      "surahNumber": 19,
+      "ayahNumber": 34,
+      "lineNumber": 5,
+      "rotation": 0,
+      "bbox": {
+        "x": 0.348593,
+        "y": 0.151031,
+        "width": 0.51292,
+        "height": 0.061876
+      }
+    },
+    {
+      "refKey": "19:35",
+      "surahNumber": 19,
+      "ayahNumber": 35,
+      "lineNumber": 5,
+      "rotation": 0,
+      "bbox": {
+        "x": 0.135415,
+        "y": 0.157019,
+        "width": 0.21447,
+        "height": 0.057884
+      }
+    },
+    {
+      "refKey": "19:35",
+      "surahNumber": 19,
+      "ayahNumber": 35,
+      "lineNumber": 6,
+      "rotation": 0,
+      "bbox": {
+        "x": 0.134123,
+        "y": 0.210912,
+        "width": 0.729974,
+        "height": 0.058882
+      }
+    },
+    {
+      "refKey": "19:35",
+      "surahNumber": 19,
+      "ayahNumber": 35,
+      "lineNumber": 7,
+      "rotation": 0,
+      "bbox": {
+        "x": 0.752986,
+        "y": 0.269794,
+        "width": 0.108527,
+        "height": 0.053892
+      }
+    },
+    {
+      "refKey": "19:36",
+      "surahNumber": 19,
+      "ayahNumber": 36,
+      "lineNumber": 6,
+      "rotation": 0,
+      "bbox": {
+        "x": 0.134123,
+        "y": 0.269794,
+        "width": 0.621447,
+        "height": 0.058899
+      }
+    },
+    {
+      "refKey": "19:37",
+      "surahNumber": 19,
+      "ayahNumber": 37,
+      "lineNumber": 7,
+      "rotation": 0,
+      "bbox": {
+        "x": 0.131539,
+        "y": 0.324684,
+        "width": 0.729974,
+        "height": 0.058882
+      }
+    },
+    {
+      "refKey": "19:37",
+      "surahNumber": 19,
+      "ayahNumber": 37,
+      "lineNumber": 8,
+      "rotation": 0,
+      "bbox": {
+        "x": 0.688386,
+        "y": 0.38157,
+        "width": 0.171835,
+        "height": 0.05988
+      }
+    },
+    {
+      "refKey": "19:38",
+      "surahNumber": 19,
+      "ayahNumber": 38,
+      "lineNumber": 8,
+      "rotation": 0,
+      "bbox": {
+        "x": 0.134123,
+        "y": 0.382568,
+        "width": 0.554264,
+        "height": 0.057884
+      }
+    },
+    {
+      "refKey": "19:38",
+      "surahNumber": 19,
+      "ayahNumber": 38,
+      "lineNumber": 9,
+      "rotation": 0,
+      "bbox": {
+        "x": 0.569523,
+        "y": 0.440452,
+        "width": 0.290698,
+        "height": 0.053892
+      }
+    },
+    {
+      "refKey": "19:39",
+      "surahNumber": 19,
+      "ayahNumber": 39,
+      "lineNumber": 9,
+      "rotation": 0,
+      "bbox": {
+        "x": 0.136707,
+        "y": 0.439454,
+        "width": 0.435401,
+        "height": 0.057884
+      }
+    },
+    {
+      "refKey": "19:39",
+      "surahNumber": 19,
+      "ayahNumber": 39,
+      "lineNumber": 10,
+      "rotation": 0,
+      "bbox": {
+        "x": 0.348593,
+        "y": 0.495343,
+        "width": 0.510336,
+        "height": 0.057884
+      }
+    },
+    {
+      "refKey": "19:40",
+      "surahNumber": 19,
+      "ayahNumber": 40,
+      "lineNumber": 10,
+      "rotation": 0,
+      "bbox": {
+        "x": 0.135415,
+        "y": 0.498337,
+        "width": 0.215762,
+        "height": 0.057884
+      }
+    },
+    {
+      "refKey": "19:40",
+      "surahNumber": 19,
+      "ayahNumber": 40,
+      "lineNumber": 11,
+      "rotation": 0,
+      "bbox": {
+        "x": 0.382185,
+        "y": 0.550233,
+        "width": 0.48062,
+        "height": 0.062874
+      }
+    },
+    {
+      "refKey": "19:41",
+      "surahNumber": 19,
+      "ayahNumber": 41,
+      "lineNumber": 11,
+      "rotation": 0,
+      "bbox": {
+        "x": 0.131539,
+        "y": 0.555223,
+        "width": 0.251938,
+        "height": 0.05988
+      }
+    },
+    {
+      "refKey": "19:41",
+      "surahNumber": 19,
+      "ayahNumber": 41,
+      "lineNumber": 12,
+      "rotation": 0,
+      "bbox": {
+        "x": 0.462288,
+        "y": 0.612109,
+        "width": 0.396641,
+        "height": 0.056886
+      }
+    },
+    {
+      "refKey": "19:42",
+      "surahNumber": 19,
+      "ayahNumber": 42,
+      "lineNumber": 12,
+      "rotation": 0,
+      "bbox": {
+        "x": 0.135415,
+        "y": 0.612109,
+        "width": 0.325581,
+        "height": 0.056886
+      }
+    },
+    {
+      "refKey": "19:42",
+      "surahNumber": 19,
+      "ayahNumber": 42,
+      "lineNumber": 13,
+      "rotation": 0,
+      "bbox": {
+        "x": 0.334381,
+        "y": 0.669993,
+        "width": 0.527132,
+        "height": 0.058882
+      }
+    },
+    {
+      "refKey": "19:43",
+      "surahNumber": 19,
+      "ayahNumber": 43,
+      "lineNumber": 13,
+      "rotation": 0,
+      "bbox": {
+        "x": 0.134123,
+        "y": 0.668995,
+        "width": 0.200258,
+        "height": 0.061876
+      }
+    },
+    {
+      "refKey": "19:43",
+      "surahNumber": 19,
+      "ayahNumber": 43,
+      "lineNumber": 14,
+      "rotation": 0,
+      "bbox": {
+        "x": 0.128589,
+        "y": 0.721769,
+        "width": 0.734187,
+        "height": 0.06461
+      }
+    },
+    {
+      "refKey": "19:44",
+      "surahNumber": 19,
+      "ayahNumber": 44,
+      "lineNumber": 14,
+      "rotation": 0,
+      "bbox": {
+        "x": 0.133107,
+        "y": 0.782887,
+        "width": 0.738705,
+        "height": 0.061118
+      }
+    },
+    {
+      "refKey": "19:45",
+      "surahNumber": 19,
+      "ayahNumber": 45,
+      "lineNumber": 15,
+      "rotation": 0,
+      "bbox": {
+        "x": 0.130848,
+        "y": 0.840512,
+        "width": 0.734187,
+        "height": 0.057625
+      }
+    },
+    {
+      "refKey": "19:45",
+      "surahNumber": 19,
+      "ayahNumber": 45,
+      "lineNumber": 16,
+      "rotation": 0,
+      "bbox": {
+        "x": 0.657204,
+        "y": 0.898137,
+        "width": 0.205572,
+        "height": 0.06461
+      }
+    },
+    {
+      "refKey": "19:46",
+      "surahNumber": 19,
+      "ayahNumber": 46,
+      "lineNumber": 16,
+      "rotation": 0,
+      "bbox": {
+        "x": 0.137625,
+        "y": 0.896391,
+        "width": 0.524096,
+        "height": 0.062864
+      }
+    }
+  ]
+}

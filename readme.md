@@ -176,15 +176,15 @@ The screenshots below demonstrate ayah highlighting and interaction using this d
 
 #### Surah Al-Fatiha (Page 2)
 
-![Surah Al-Fatiha - Page 2](./samples/page_002.png)
+![Surah Al-Fatiha - Page 2](./samples/page_002.webp)
 
 #### Surah Al-Baqarah (Page 4)
 
-![Surah Al-Baqarah - Page 4](./samples/page_004.png)
+![Surah Al-Baqarah - Page 4](./samples/page_004.webp)
 
 #### Surah Al-Muzzammil & Al-Muddathir (Page 522)
 
-![Surah Al-Muzzammil & Al-Muddathir - Page 522](./samples/page_522.png)
+![Surah Al-Muzzammil & Al-Muddathir - Page 522](./samples/page_522.webp)
 
 ### Example Implementation
 

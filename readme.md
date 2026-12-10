@@ -197,6 +197,12 @@ This dataset is currently used in our mobile application for features such as:
 
 EzTajweed:
 
-https://play.google.com/store/apps/details?id=com.eztajweed.app
+![Surah Al-Fatiha - Page 2](./samples/image_3.jpeg)
+
+
+**Link:** https://play.google.com/store/apps/details?id=com.eztajweed.app
+
+
+
 
 
